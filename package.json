@@ -1,0 +1,19 @@
+{
+  "name": "alfreds-app",
+  "version": "1.0.0",
+  "description": "A simple TypeScript todo app",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch",
+    "serve": "npx http-server . -p 8080 -o"
+  },
+  "keywords": ["todo", "typescript"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.3.3",
+    "@types/node": "^20.10.6"
+  }
+}
+
